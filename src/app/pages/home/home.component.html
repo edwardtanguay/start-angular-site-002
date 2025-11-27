@@ -1,0 +1,56 @@
+<section class="space-y-12">
+  <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+    <div class="rounded-3xl bg-white/90 p-8 shadow-sm ring-1 ring-gray-200">
+      <p class="text-sm font-semibold uppercase tracking-[0.3em] text-gray-500">Precision without noise</p>
+      <h1 class="mt-6 text-4xl font-semibold leading-tight text-gray-900 md:text-5xl">
+        Calm, reduced digital spaces for teams building serious products.
+      </h1>
+      <p class="mt-6 text-lg text-gray-600">
+        We blend strategy, experience design, and Angular engineering so your launches look intentional,
+        run fast, and stay consistent at scale.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <span *ngFor="let feature of features" class="rounded-full border border-gray-200 bg-gray-50 px-4 py-2 text-sm font-medium text-gray-700">
+          {{ feature }}
+        </span>
+      </div>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a routerLink="/capabilities" class="inline-flex items-center justify-center rounded-full bg-gray-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-black">
+          Explore capabilities
+        </a>
+        <a routerLink="/contact" class="inline-flex items-center justify-center rounded-full border border-gray-300 px-6 py-3 text-sm font-semibold text-gray-800 transition hover:border-gray-400">
+          Partner with us
+        </a>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-6 rounded-3xl bg-white/60 p-8 ring-1 ring-gray-200">
+      <div class="rounded-2xl border border-dashed border-gray-300 bg-gray-50 p-6">
+        <p class="text-sm font-semibold uppercase tracking-[0.3em] text-gray-500">Snapshot</p>
+        <p class="mt-4 text-3xl font-semibold text-gray-900">Design governance + code acceleration in one lane.</p>
+        <p class="mt-4 text-gray-600">
+          Senior designers and engineers working in the same doc, the same sprint, and the same accountability frame.
+        </p>
+      </div>
+      <div class="grid gap-4 rounded-2xl bg-gray-900/95 p-6 text-white sm:grid-cols-3">
+        <div *ngFor="let stat of stats" class="space-y-1">
+          <p class="text-2xl font-semibold">{{ stat.value }}</p>
+          <p class="text-sm text-gray-200">{{ stat.label }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid gap-6 lg:grid-cols-3">
+    <article *ngFor="let pillar of pillars" class="rounded-3xl border border-gray-200 bg-white/80 p-6 shadow-sm">
+      <p class="text-xs font-semibold uppercase tracking-[0.4em] text-gray-500">{{ pillar.title }}</p>
+      <p class="mt-3 text-lg font-semibold text-gray-900">{{ pillar.description }}</p>
+      <ul class="mt-6 space-y-2 text-sm text-gray-600">
+        <li *ngFor="let item of pillar.items" class="flex items-center gap-2">
+          <span class="h-1.5 w-1.5 rounded-full bg-gray-400"></span>
+          {{ item }}
+        </li>
+      </ul>
+    </article>
+  </div>
+</section>

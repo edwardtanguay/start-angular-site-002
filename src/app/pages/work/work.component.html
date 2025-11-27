@@ -1,0 +1,25 @@
+<section class="space-y-10">
+  <header class="space-y-4">
+    <p class="text-xs font-semibold uppercase tracking-[0.4em] text-gray-500">Selected work</p>
+    <h2 class="text-3xl font-semibold text-gray-900 md:text-4xl">We plug into complex teams and leave them calmer than we found them.</h2>
+    <p class="text-base text-gray-600">Here is a snapshot of recent multi-track engagements. Details available upon request under NDA.</p>
+  </header>
+
+  <div class="grid gap-6 md:grid-cols-3">
+    <article *ngFor="let study of caseStudies" class="flex flex-col rounded-3xl border border-gray-200 bg-white/80 p-6 shadow-sm">
+      <div class="flex items-center justify-between text-sm text-gray-500">
+        <span class="font-semibold text-gray-900">{{ study.client }}</span>
+        <span class="rounded-full border border-gray-200 px-3 py-1 text-xs uppercase tracking-wider">{{ study.badge }}</span>
+      </div>
+      <p class="mt-4 flex-1 text-sm text-gray-700">{{ study.summary }}</p>
+      <p class="mt-6 text-sm font-medium text-gray-900">{{ study.result }}</p>
+    </article>
+  </div>
+
+  <div class="grid gap-4 rounded-3xl border border-gray-200 bg-gray-900/95 p-8 text-white md:grid-cols-3">
+    <article *ngFor="let insight of insightHighlights" class="space-y-2">
+      <p class="text-xs font-semibold uppercase tracking-[0.4em] text-gray-300">{{ insight.title }}</p>
+      <p class="text-sm text-gray-100">{{ insight.detail }}</p>
+    </article>
+  </div>
+</section>
